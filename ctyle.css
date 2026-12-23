@@ -75,10 +75,35 @@ body {
     gap:10px;
     width:fit-content;
     border-radius:8px;
-    width:210px;
-    height: 50px;
+    width:200px;
+    height:20px;
+     white-space: nowrap;
+     font-weight:400px;
+     font-size:11px;
+     border: 1px solid rgb(34, 33, 36);
+     position: relative;
+     left:600px;
+     top:50px;
+}
+.h-a-btn:hover{
+      border:1px solid  chocolate;
 }
 .h-a-icen{
-    width:5px;
-    height:5px; 
+    width:11px;
+    height: 11px;
+    font-weight:400px;
+     font-size:11px;
 }
+.headr-aside{
+    position: absolute;
+}
+.section{
+    position: absolute;
+}
+.asedi-h{
+    font-size:100px;
+    position: relative;
+    left:250px;
+}
+
+
