@@ -1,0 +1,81 @@
+.headr-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 500px;
+    height: 100%;
+    white-space: nowrap;
+    gap:800px;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    white-space: nowrap;
+    gap:10px;
+    padding-left:50px;
+}
+
+.headr-btn:hover {
+    border-radius: 6px;
+    background-color:chocolate;
+     border:1px solid black;
+     transition:0,7s;
+}
+
+.headr-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.headr-wr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    white-space: nowrap;
+    gap: 10px;
+}
+
+.wr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    white-space: nowrap;
+    gap:60px;
+}
+.documen{
+    padding-left:19px;
+}
+.hovr{
+    text-decoration:none;
+    color: white;
+}
+.hovr:hover{
+   color: chocolate;
+}
+
+
+.btn-h6{
+    color:rgba(161, 161, 170, 1);
+}
+.h-a-btn{
+    background-color:transparent;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:10px;
+    width:fit-content;
+    border-radius:8px;
+}
+.h-a-icen{
+    font-size:10px;
+}
