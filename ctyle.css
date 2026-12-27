@@ -107,6 +107,7 @@ body {
 
 .headr-section {
     position: absolute;
+   
 }
 
 .asedi-h {
@@ -123,13 +124,26 @@ body {
 }
 
 .btnnn {
-    background: transparent;
+    background: rgba(250, 250, 250, 0.2);
     color: white;
     position: relative;
-    right:180px;
+    right: -370px;
+    top: 10px;
+    border: 1px solid black;
+    border-radius: 4px;
 }
-
 .btnn {
     position: relative;
-    left:250px;
+    left: 359px;
+    top: 10px;
+    border-radius:5px;
+    border: 1px solid black;
+}
+
+.headr-beckgraunt {
+    background: url(headr-beck-img/glows\ \(1\).svg);
+    width: 1260px;
+    height: 699px;
+    position: relative;
+    top: -120px;
 }
